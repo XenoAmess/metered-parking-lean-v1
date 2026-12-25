@@ -58,12 +58,12 @@ Uniform survival for all safe words and the individual model.
 - [`Metered.uniform_lower`](Challenge.lean#L458)
 - [`Metered.lower`](Challenge.lean#L453)
 - [`Metered.long_lower`](Challenge.lean#L395)
-- [`Short.short_bound`](Challenge.lean#L442)
+- [`Short.verified_short_bound`](Challenge.lean#L442) from `Short.short_bound`
 - [`Metered.parameter_choice`](Challenge.lean#L418)
 - [`Metered.setup`](Challenge.lean#L420)
 - [`Density.choose_size`](Challenge.lean#L400)
 - [`Metered.Conditions.fits`](Challenge.lean#L385)
-- [`Short.segment_bound`](Challenge.lean#L438)
+- [`Short.verified_segment_bound`](Challenge.lean#L438) from `Short.segment_bound`
 
 ## §2 Lemma 4
 
@@ -214,5 +214,5 @@ Positive fraction of long-only words by four distinguished cars.
 - [`Explicit.constant_pos`](Challenge.lean#L846)
 - [`Explicit.exists_survival`](Challenge.lean#L843)
 - [`Explicit.constant_eq`](Challenge.lean#L845)
-- [`Markers.table`](Challenge.lean#L147)
-- [`Markers.table_rev`](Challenge.lean#L161)
+- [`Markers.verified_table`](Challenge.lean#L147) from `Markers.table`
+- [`Markers.verified_table_rev`](Challenge.lean#L161) from `Markers.table_rev`
