@@ -1,0 +1,33 @@
+project:
+  name: "Simultaneous Comparisons for Metered Parking Functions"
+  description: >-
+    The development compares a union over long uniform meters with an intersection
+    over short uniform meters. It proves survival bounds, separation and strictness,
+    the two length thresholds for positive-density reversals, and matching bounds
+    on the two directed differences of nearby success sets. The general conjecture
+    on monotonicity of the individual counts remains open.
+  authors: ["Jin Xu"]
+  responsible_maintainers: ["Jin Xu"]
+  license: MIT
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05A15", "05A16"]
+sources:
+  - title: "Simultaneous Comparisons for Metered Parking Functions"
+    type: paper
+    authors: ["Jin Xu"]
+    id: "https://doi.org/10.5281/zenodo.25626824"
+    relationship: formalizes
+    notes: "Version 1.0. PROOFS.md maps the statements and intermediate results to the article."
+automation:
+  methods:
+    - method: agent
+      tool_setup: "OpenAI Codex, Lean 4.37.1 and a pinned Mathlib"
+  notes: >-
+    Codex was used extensively for literature searches, mathematical arguments,
+    writing, the Lean development, testing and preparation of this snapshot.
+review:
+  status: agent-reviewed
+  notes: >-
+    Automated review and local kernel checks cover the attached formal statements
+    and their proof dependencies. No external human peer review is claimed.
